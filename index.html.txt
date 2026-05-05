@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SkillMatch - University Team Builder</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b1220;
+    }
+
+    /* TOP HEADER */
+    .header {
+      height: 60px;
+      background: linear-gradient(90deg, #2563EB, #7C3AED);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .header span {
+      opacity: 0.9;
+      font-weight: normal;
+    }
+
+    /* IFRAME */
+    iframe {
+      width: 100%;
+      height: calc(100vh - 60px);
+      border: none;
+      background: white;
+    }
+
+    /* LOADER */
+    .loader {
+      position: absolute;
+      top: 60px;
+      left: 0;
+      width: 100%;
+      height: calc(100vh - 60px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #2563EB;
+      font-size: 18px;
+      background: #0b1220;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    SkillMatch
+    <span>University Team Builder Platform</span>
+  </div>
+
+  <div class="loader" id="loader">
+    Yuklanmoqda...
+  </div>
+
+  <iframe 
+    id="figmaFrame"
+    src="https://flash-queue-75145311.figma.site">
+  </iframe>
+
+  <script>
+    const iframe = document.getElementById("figmaFrame");
+    const loader = document.getElementById("loader");
+
+    iframe.onload = function () {
+      loader.style.display = "none";
+    };
+  </script>
+
+</body>
+</html>
